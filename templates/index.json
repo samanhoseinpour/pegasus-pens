@@ -98,7 +98,7 @@
         "kind_2": {
           "type": "featured_collection",
           "settings": {
-            "collection": "segmented-wood"
+            "collection": "exotic-or-distinctively-figured-wood-pen"
           }
         },
         "kind_3": {
@@ -153,8 +153,8 @@
         "tab_3": {
           "type": "tab",
           "settings": {
-            "title": "Segmented wood",
-            "collection": "segmented-wood"
+            "title": "Exotic and figured wood",
+            "collection": "exotic-or-distinctively-figured-wood-pen"
           }
         }
       },
@@ -232,10 +232,10 @@
           "type": "star",
           "settings": {
             "name": "Scheat",
-            "title": "Segmented wood",
+            "title": "Exotic and figured wood",
             "text": "Up to six woods, from ebony to purpleheart, joined in bands and shaped as one.",
-            "link_label": "Shop segmented wood",
-            "link": "shopify://collections/segmented-wood"
+            "link_label": "Shop exotic and figured wood",
+            "link": "shopify://collections/exotic-or-distinctively-figured-wood-pen"
           }
         },
         "star_3": {
@@ -549,7 +549,7 @@
         "item_2": {
           "type": "item",
           "settings": {
-            "text": "Segmented wood"
+            "text": "Exotic and figured wood"
           }
         },
         "item_3": {
@@ -644,8 +644,8 @@
         "link_2": {
           "type": "link",
           "settings": {
-            "label": "Segmented wood",
-            "link": "shopify://collections/segmented-wood"
+            "label": "Exotic and figured wood",
+            "link": "shopify://collections/exotic-or-distinctively-figured-wood-pen"
           }
         },
         "link_3": {
