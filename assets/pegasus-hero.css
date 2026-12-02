@@ -113,7 +113,7 @@
 }
 
 @keyframes pg-medal-open {
-  from { clip-path: circle(0% at 50% 50%); }
+  from { clip-path: circle(34% at 50% 50%); }
   to { clip-path: circle(50% at 50% 50%); }
 }
 
